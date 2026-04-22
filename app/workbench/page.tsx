@@ -133,7 +133,7 @@ export default function WorkbenchPage() {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[oklch(0.65_0.28_310)] to-[oklch(0.70_0.25_340)]">
               <Sparkles className="h-5 w-5 text-white" />
             </div>
-            <span className="text-lg font-bold text-foreground">PixelAlchemy</span>
+            <span className="text-lg font-bold text-foreground">ContinuArt</span>
           </Link>
           <span className="text-sm text-muted-foreground">创作工作台</span>
         </div>

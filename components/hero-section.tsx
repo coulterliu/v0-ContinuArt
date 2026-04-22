@@ -42,7 +42,7 @@ export function HeroSection() {
 
         {/* Subtitle */}
         <p className="mb-10 max-w-2xl text-center text-lg leading-relaxed text-muted-foreground sm:text-xl text-pretty">
-          PixelAlchemy是最先进的AI图像生成平台，让创意无限绽放。
+          ContinuArt是最先进的AI图像生成平台，让创意无限绽放。
           只需输入文字描述，即刻生成令人惊艳的高质量图像。
         </p>
 

@@ -70,7 +70,7 @@ export function GallerySection() {
             由AI创作的精彩作品
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground text-pretty">
-            探索PixelAlchemy用户创作的惊艳图像，见证AI艺术的无限可能
+            探索ContinuArt用户创作的惊艳图像，见证AI艺术的无限可能
           </p>
         </div>
 

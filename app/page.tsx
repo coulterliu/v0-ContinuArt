@@ -31,10 +31,10 @@ export default function Home() {
                   />
                 </svg>
               </div>
-              <span className="text-lg font-bold text-foreground">PixelAlchemy</span>
+              <span className="text-lg font-bold text-foreground">ContinuArt</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              &copy; {new Date().getFullYear()} PixelAlchemy. 保留所有权利。
+              &copy; {new Date().getFullYear()} ContinuArt. 保留所有权利。
             </p>
           </div>
         </div>

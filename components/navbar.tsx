@@ -17,7 +17,7 @@ export function Navbar() {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[oklch(0.65_0.28_310)] to-[oklch(0.70_0.25_340)]">
               <Sparkles className="h-5 w-5 text-white" />
             </div>
-            <span className="text-xl font-bold text-foreground">PixelAlchemy</span>
+            <span className="text-xl font-bold text-foreground">ContinuArt</span>
           </Link>
 
           {/* Desktop Navigation */}

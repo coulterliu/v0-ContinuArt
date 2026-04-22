@@ -6,8 +6,8 @@ import './globals.css'
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: 'PixelAlchemy - AI图像生成平台',
-  description: '将你的想象力，炼成视觉黄金。PixelAlchemy是最先进的AI图像生成平台。',
+  title: 'ContinuArt - AI图像生成平台',
+  description: '将你的想象力，炼成视觉黄金。ContinuArt是最先进的AI图像生成平台。',
   generator: 'v0.app',
   icons: {
     icon: [

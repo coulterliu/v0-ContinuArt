@@ -37,7 +37,7 @@ export function FeaturesSection() {
             强大功能，释放无限创意
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground text-pretty">
-            PixelAlchemy配备业界领先的AI技术，让每一位创作者都能轻松实现专业级创作
+            ContinuArt配备业界领先的AI技术，让每一位创作者都能轻松实现专业级创作
           </p>
         </div>
 
